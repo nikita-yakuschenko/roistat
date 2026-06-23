@@ -28,6 +28,10 @@
 python3 server.py
 ```
 
+## Деплой на сервер
+
+Инструкция для Dokploy: [`DEPLOY.md`](DEPLOY.md)
+
 Проверка:
 
 ```bash
